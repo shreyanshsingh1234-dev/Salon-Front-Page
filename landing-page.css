@@ -1,0 +1,429 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #2c2c2c;      /* Dark gray for text & backgrounds */
+    --accent-color: #d4a574;       /* Gold for highlights */
+    --light-bg: #f8f8f8;           /* Light gray for sections */
+    --text-dark: #333333;          /* Dark text */
+    --text-light: #666666;         /* Gray text */
+    --white: #ffffff;              /* White */
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--text-dark);
+}
+
+/* ========================================
+   HEADER & NAVIGATION
+   Top bar with logo and menu links  
+   ======================================== */
+header {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 16px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--accent-color);
+    text-decoration: none;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 32px;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    transition: color 0.3s ease;
+    font-size: 15.2px;
+}
+
+nav a:hover {
+    color: var(--accent-color);
+}
+
+/* ========================================
+   HERO SECTION
+   Large headline with call-to-action button
+   ======================================== */
+.hero {
+    background: linear-gradient(135deg, var(--primary-color) 0%, #3a3a3a 100%);
+    color: var(--white);
+    padding: 96px 32px;
+    text-align: center;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 16px;
+    font-weight: 700;
+}
+
+.hero p {
+    font-size: 20.8px;
+    margin-bottom: 8px;
+    font-weight: 300;
+}
+
+.tagline {
+    font-size: 17.6px;
+    color: var(--accent-color);
+    margin-bottom: 32px;
+    font-style: italic;
+}
+
+/* Button styling for call-to-action */
+.cta-button {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+    padding: 16px 40px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: 2px solid var(--accent-color);
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.cta-button:hover {
+    background-color: transparent;
+    color: var(--accent-color);
+}
+
+/* ========================================
+   SERVICES SECTION
+   Shows 3 service cards (Hair, Spa, Makeup)
+   ======================================== */
+.services {
+    padding: 64px 32px;
+    background-color: var(--white);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-title {
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 48px;
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+}
+
+/* Individual service card styling */
+.service-card {
+    background: var(--light-bg);
+    padding: 32px;
+    border-radius: 8px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.service-icon {
+    font-size: 40px;
+    margin-bottom: 16px;
+}
+
+.service-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 8px;
+    font-size: 20.8px;
+}
+
+.service-card p {
+    color: var(--text-light);
+    font-size: 15.2px;
+}
+
+/* ========================================
+   ABOUT SECTION
+   Business background and value proposition
+   ======================================== */
+.about {
+    padding: 64px 32px;
+    background-color: var(--light-bg);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+    align-items: center;
+}
+
+.about-text h2 {
+    color: var(--primary-color);
+    margin-bottom: 16px;
+    font-size: 32px;
+}
+
+.about-text p {
+    color: var(--text-light);
+    margin-bottom: 16px;
+    line-height: 1.8;
+}
+
+.highlight {
+    color: var(--accent-color);
+    font-weight: 600;
+}
+
+/* ========================================
+   CONTACT SECTION
+   Booking form and contact information
+   ======================================== */
+.contact {
+    padding: 64px 32px;
+    background-color: var(--white);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 48px;
+}
+
+/* Contact form styling */
+.contact-form {
+    background: var(--light-bg);
+    padding: 32px;
+    border-radius: 8px;
+}
+
+.form-group {
+    margin-bottom: 24px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 15.2px;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* Form focus state (when clicking on input) */
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 3px rgba(212, 165, 116, 0.1);
+}
+
+/* Submit button styling */
+.submit-btn {
+    width: 100%;
+    padding: 16px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 16px;
+}
+
+.submit-btn:hover {
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+}
+
+/* Contact info cards (phone, location, etc.) */
+.contact-info {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+}
+
+.info-card {
+    padding: 24px;
+    background: var(--light-bg);
+    border-radius: 8px;
+    text-align: center;
+}
+
+.info-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 8px;
+}
+
+.info-card p {
+    color: var(--text-light);
+}
+
+/* Social media links */
+.social-links {
+    margin-top: 32px;
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+}
+
+.social-links a {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    border-radius: 50%;
+    text-align: center;
+    line-height: 40px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.social-links a:hover {
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+}
+
+/* ========================================
+   FOOTER
+   Copyright and closing info
+   ======================================== */
+footer {
+    background-color: var(--primary-color);
+    color: var(--white);
+    text-align: center;
+    padding: 32px;
+}
+
+footer p {
+    font-size: 14.4px;
+}
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+   Adjusts layout for tablets (768px and below)
+   ======================================== */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        gap: 16px;
+        display: none;
+    }
+
+    nav ul.active {
+        display: flex;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 17.6px;
+    }
+
+    .section-title {
+        font-size: 32px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ========================================
+   SMALL MOBILE RESPONSIVENESS
+   Further adjustments for phones (480px and below)
+   ======================================== */
+@media (max-width: 480px) {
+    header {
+        padding: 16px 8px;
+    }
+
+    .logo {
+        font-size: 19.2px;
+    }
+
+    .hero {
+        padding: 64px 16px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .section-title {
+        font-size: 24px;
+    }
+
+    .services,
+    .about,
+    .contact {
+        padding: 32px 16px;
+    }
+}

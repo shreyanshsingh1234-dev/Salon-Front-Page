@@ -1,0 +1,202 @@
+/* ========================================
+   WELCOME AREA STYLES
+   Header, Navigation, and Hero Section
+   ======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #2c2c2c;      /* Dark gray for text & backgrounds */
+    --accent-color: #d4a574;       /* Gold for highlights */
+    --light-bg: #f8f8f8;           /* Light gray for sections */
+    --text-dark: #333333;          /* Dark text */
+    --text-light: #666666;         /* Gray text */
+    --white: #ffffff;              /* White */
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--text-dark);
+}
+
+/* ========================================
+   HEADER & NAVIGATION
+   Top bar with logo and menu links
+   ======================================== */
+header {
+    background-color: var(--primary-color);
+    color: var(--white);
+    padding: 16px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--accent-color);
+    text-decoration: none;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 32px;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    transition: color 0.3s ease;
+    font-size: 15.2px;
+}
+
+nav a:hover {
+    color: var(--accent-color);
+}
+
+/* ========================================
+   HERO SECTION
+   Large headline with call-to-action button
+   ======================================== */
+.hero {
+    background: linear-gradient(135deg, var(--primary-color) 0%, #3a3a3a 100%);
+    color: var(--white);
+    padding: 96px 32px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::before {
+    content: "UrbanGlow Salon   UrbanGlow Salon   UrbanGlow Salon   UrbanGlow Salon   UrbanGlow Salon   UrbanGlow Salon\AUrbanGlow Salon   UrbanGlow Salon   UrbanGlow Salon   UrbanGlow Salon   UrbanGlow Salon   UrbanGlow Salon\AUrbanGlow Salon   UrbanGlow Salon   UrbanGlow Salon   UrbanGlow Salon   UrbanGlow Salon   UrbanGlow Salon\AUrbanGlow Salon   UrbanGlow Salon   UrbanGlow Salon   UrbanGlow Salon   UrbanGlow Salon   UrbanGlow Salon\AUrbanGlow Salon   UrbanGlow Salon   UrbanGlow Salon   UrbanGlow Salon   UrbanGlow Salon   UrbanGlow Salon\AUrbanGlow Salon   UrbanGlow Salon   UrbanGlow Salon   UrbanGlow Salon   UrbanGlow Salon   UrbanGlow Salon\AUrbanGlow Salon   UrbanGlow Salon   UrbanGlow Salon   UrbanGlow Salon   UrbanGlow Salon   UrbanGlow Salon\AUrbanGlow Salon   UrbanGlow Salon   UrbanGlow Salon   UrbanGlow Salon   UrbanGlow Salon   UrbanGlow Salon";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    font-size: 48px;
+    font-weight: 300;
+    color: rgba(255, 255, 255, 0.05);
+    white-space: pre;
+    line-height: 1.5;
+    pointer-events: none;
+    z-index: 0;
+    overflow: hidden;
+}
+
+.hero h1,
+.hero p,
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 16px;
+    font-weight: 700;
+}
+
+.hero p {
+    font-size: 20.8px;
+    margin-bottom: 8px;
+    font-weight: 300;
+}
+
+.tagline {
+    font-size: 17.6px;
+    color: var(--accent-color);
+    margin-bottom: 32px;
+    font-style: italic;
+}
+
+/* Button styling for call-to-action */
+.cta-button {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+    padding: 16px 40px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: 2px solid var(--accent-color);
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.cta-button:hover {
+    background-color: transparent;
+    color: var(--accent-color);
+}
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+   Adjusts layout for tablets (768px and below)
+   ======================================== */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        gap: 16px;
+        display: none;
+    }
+
+    nav ul.active {
+        display: flex;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .hero p {
+        font-size: 17.6px;
+    }
+}
+
+/* ========================================
+   SMALL MOBILE RESPONSIVENESS
+   Further adjustments for phones (480px and below)
+   ======================================== */
+@media (max-width: 480px) {
+    header {
+        padding: 16px 8px;
+    }
+
+    .logo {
+        font-size: 19.2px;
+    }
+
+    .hero {
+        padding: 64px 16px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+}

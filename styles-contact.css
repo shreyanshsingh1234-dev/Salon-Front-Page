@@ -1,0 +1,183 @@
+/* ========================================
+   CONTACT US AREA STYLES
+   Contact form and contact information
+   ======================================== */
+
+:root {
+    --primary-color: #2c2c2c;      /* Dark gray for text & backgrounds */
+    --accent-color: #d4a574;       /* Gold for highlights */
+    --light-bg: #f8f8f8;           /* Light gray for sections */
+    --text-dark: #333333;          /* Dark text */
+    --text-light: #666666;         /* Gray text */
+    --white: #ffffff;              /* White */
+}
+
+/* ========================================
+   CONTACT SECTION
+   Booking form and contact information
+   ======================================== */
+.contact {
+    padding: 64px 32px;
+    background-color: var(--white);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.contact-container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 48px;
+}
+
+/* Contact form styling */
+.contact-form {
+    background: var(--light-bg);
+    padding: 32px;
+    border-radius: 8px;
+}
+
+.form-group {
+    margin-bottom: 24px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-family: inherit;
+    font-size: 15.2px;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* Form focus state (when clicking on input) */
+.form-group input:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 3px rgba(212, 165, 116, 0.1);
+}
+
+/* Submit button styling */
+.submit-btn {
+    width: 100%;
+    padding: 16px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    border: none;
+    border-radius: 4px;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.submit-btn:hover {
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+    transform: scale(1.05);
+    box-shadow: 0 0 20px rgba(212, 165, 116, 0.8), 
+                0 0 40px rgba(212, 165, 116, 0.5), 
+                0 8px 20px rgba(212, 165, 116, 0.3);
+}
+
+.submit-btn:active {
+    transform: scale(0.98);
+}
+
+/* Contact info cards (phone, location, etc.) */
+.contact-info {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+}
+
+.info-card {
+    padding: 24px;
+    background: var(--light-bg);
+    border-radius: 8px;
+    text-align: center;
+}
+
+.info-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 8px;
+}
+
+.info-card p {
+    color: var(--text-light);
+}
+
+/* Social media links */
+.social-links {
+    margin-top: 32px;
+    display: flex;
+    justify-content: center;
+    gap: 24px;
+}
+
+.social-links a {
+    display: inline-block;
+    width: 40px;
+    height: 40px;
+    background-color: var(--primary-color);
+    color: var(--white);
+    border-radius: 50%;
+    text-align: center;
+    line-height: 40px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+.social-links a:hover {
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+}
+
+/* ========================================
+   FOOTER
+   Copyright and closing info
+   ======================================== */
+footer {
+    background-color: var(--primary-color);
+    color: var(--white);
+    text-align: center;
+    padding: 32px;
+}
+
+footer p {
+    font-size: 14.4px;
+}
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+   Adjusts layout for tablets (768px and below)
+   ======================================== */
+@media (max-width: 768px) {
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ========================================
+   SMALL MOBILE RESPONSIVENESS
+   Further adjustments for phones (480px and below)
+   ======================================== */
+@media (max-width: 480px) {
+    .contact {
+        padding: 32px 16px;
+    }
+}

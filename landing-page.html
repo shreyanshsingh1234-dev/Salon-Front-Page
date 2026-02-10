@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrbanGlow Salon - Style & Confidence</title>
+
+    <!-- Separate CSS files for different sections -->
+    <link rel="stylesheet" href="styles-welcome.css">
+    <link rel="stylesheet" href="styles-services.css">
+    <link rel="stylesheet" href="styles-contact.css">
+</head>
+
+<body>
+
+    <!-- NAV BAR -->
+    <header>
+        <div class="logo">✨ UrbanGlow Salon</div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION (The Big Header) -->
+    <section class="hero" id="home">
+        <h1>Welcome to UrbanGlow</h1>
+        <p>Style. Care. Confidence.</p>
+        <a href="#contact" class="cta-button">Book Appointment</a>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services" id="services">
+        <h2>Our Services</h2>
+        <div class="services-grid">
+            <!-- Service 1 -->
+            <div class="service-card">
+                <div class="service-icon">✂️</div> <!-- Using Emojis as simple icons -->
+                <h3>Hair Styling</h3>
+                <p>Expert cuts, coloring, and styling to make you look your best.</p>
+            </div>
+
+            <!-- Service 2 -->
+            <div class="service-card">
+                <div class="service-icon">💆</div>
+                <h3>Spa Treatments</h3>
+                <p>Relaxing massages and facials for complete rejuvenation.</p>
+            </div>
+
+            <!-- Service 3 -->
+            <div class="service-card">
+                <div class="service-icon">💄</div>
+                <h3>Makeup</h3>
+                <p>Professional makeup for weddings, parties, and events.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+        <h2>Contact Us</h2>
+        <p>We'd love to hear from you!</p>
+
+        <form>
+            <div class="form-group">
+                <label for="name">Your Name</label>
+                <input type="text" id="name" placeholder="John Doe" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="john@example.com" required>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" rows="5" placeholder="How can we help you today?"></textarea>
+            </div>
+
+            <button class="submit-btn" type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>&copy; 2026 UrbanGlow Salon. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>

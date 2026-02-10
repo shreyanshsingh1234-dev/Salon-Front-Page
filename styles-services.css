@@ -1,0 +1,138 @@
+/* ========================================
+   SERVICES AREA STYLES
+   Services section with grid layout
+   ======================================== */
+
+:root {
+    --primary-color: #2c2c2c;      /* Dark gray for text & backgrounds */
+    --accent-color: #d4a574;       /* Gold for highlights */
+    --light-bg: #f8f8f8;           /* Light gray for sections */
+    --text-dark: #333333;          /* Dark text */
+    --text-light: #666666;         /* Gray text */
+    --white: #ffffff;              /* White */
+}
+
+/* ========================================
+   SERVICES SECTION
+   Shows 3 service cards (Hair, Spa, Makeup)
+   ======================================== */
+.services {
+    padding: 64px 32px;
+    background-color: var(--white);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-title {
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 48px;
+    color: var(--primary-color);
+    font-weight: 700;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+}
+
+/* Individual service card styling */
+.service-card {
+    background: var(--light-bg);
+    padding: 32px;
+    border-radius: 8px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+.service-icon {
+    font-size: 40px;
+    margin-bottom: 16px;
+}
+
+/* service images were removed; using emoji/icon styles */
+
+.service-card h3 {
+    color: var(--primary-color);
+    margin-bottom: 8px;
+    font-size: 20.8px;
+}
+
+.service-card p {
+    color: var(--text-light);
+    font-size: 15.2px;
+}
+
+/* ========================================
+   ABOUT SECTION
+   Business background and value proposition
+   ======================================== */
+.about {
+    padding: 64px 32px;
+    background-color: var(--light-bg);
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 32px;
+    align-items: center;
+}
+
+.about-text h2 {
+    color: var(--primary-color);
+    margin-bottom: 16px;
+    font-size: 32px;
+}
+
+.about-text p {
+    color: var(--text-light);
+    margin-bottom: 16px;
+    line-height: 1.8;
+}
+
+.highlight {
+    color: var(--accent-color);
+    font-weight: 600;
+}
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+   Adjusts layout for tablets (768px and below)
+   ======================================== */
+@media (max-width: 768px) {
+    .section-title {
+        font-size: 32px;
+    }
+
+    .services-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ========================================
+   SMALL MOBILE RESPONSIVENESS
+   Further adjustments for phones (480px and below)
+   ======================================== */
+@media (max-width: 480px) {
+    .services,
+    .about {
+        padding: 32px 16px;
+    }
+
+    .section-title {
+        font-size: 24px;
+    }
+}
